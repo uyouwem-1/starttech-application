@@ -2,6 +2,12 @@
 
 Application source code, Kubernetes manifests, operational shell scripts, and GitHub Actions CI/CD pipelines for the StartTech Golang backend API and React frontend.
 
+## Live Application & Verification Endpoints
+
+- **Frontend Application (CloudFront):** https://d3ks0x30pdrcr5.cloudfront.net
+- **Backend API Health Check:** https://d3ks0x30pdrcr5.cloudfront.net/api/v1/health
+- **Direct ALB Health Endpoint:** http://k8s-default-backenda-b08313ca8a-1218673443.us-east-1.elb.amazonaws.com/api/v1/health
+
  Architecture & Components
 
 - `frontend/`: React single-page application (`package.json`, `src/`) built and synced to Amazon S3 and invalidated on Amazon CloudFront.
@@ -13,25 +19,25 @@ Application source code, Kubernetes manifests, operational shell scripts, and Gi
  Repository Layout
 
 starttech-application/
-├── .github/
-│   └── workflows/
-│       ├── frontend-ci-cd.yml
-│       └── backend-ci-cd.yml
-├── frontend/
-│   ├── package.json
-│   └── src/
-├── backend/
-│   ├── main.go
-│   └── Dockerfile
-├── k8s/
-│   ├── deployment.yaml
-│   ├── service.yaml
-│   └── ingress.yaml
-└── scripts/
-    ├── deploy-frontend.sh
-    ├── deploy-backend.sh
-    ├── health-check.sh
-    └── rollback.sh
+Γö£ΓöÇΓöÇ .github/
+Γöé   ΓööΓöÇΓöÇ workflows/
+Γöé       Γö£ΓöÇΓöÇ frontend-ci-cd.yml
+Γöé       ΓööΓöÇΓöÇ backend-ci-cd.yml
+Γö£ΓöÇΓöÇ frontend/
+Γöé   Γö£ΓöÇΓöÇ package.json
+Γöé   ΓööΓöÇΓöÇ src/
+Γö£ΓöÇΓöÇ backend/
+Γöé   Γö£ΓöÇΓöÇ main.go
+Γöé   ΓööΓöÇΓöÇ Dockerfile
+Γö£ΓöÇΓöÇ k8s/
+Γöé   Γö£ΓöÇΓöÇ deployment.yaml
+Γöé   Γö£ΓöÇΓöÇ service.yaml
+Γöé   ΓööΓöÇΓöÇ ingress.yaml
+ΓööΓöÇΓöÇ scripts/
+    Γö£ΓöÇΓöÇ deploy-frontend.sh
+    Γö£ΓöÇΓöÇ deploy-backend.sh
+    Γö£ΓöÇΓöÇ health-check.sh
+    ΓööΓöÇΓöÇ rollback.sh
 
     Note: Lifecycle Scripts Location: 
     Teardown.ps1 and Redeploy.ps1 reside in the parent workspace directory (Enterprise CICD on Amazon EKS\) alongside the starttech-application.
@@ -102,72 +108,3 @@ starttech-application/
     I Triggered backend-ci-cd.yml and frontend-ci-cd.yml (or run ./scripts/deploy-backend.sh and ./scripts/deploy-frontend.sh) so EKS pods and S3/CloudFront reflect the latest code and synced endpoints.
     5) Health Verification:
     I also verify pod readiness, backend health (/api/v1/health), and CloudFront delivery.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# @babel/compat-data
-
-> The compat-data to determine required Babel plugins
-
-See our website [@babel/compat-data](https://babeljs.io/docs/babel-compat-data) for more information.
-
-## Install
-
-Using npm:
-
-```sh
-npm install --save @babel/compat-data
-```
-
-or using yarn:
-
-```sh
-yarn add @babel/compat-data
-```
