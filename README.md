@@ -4,9 +4,9 @@ Application source code, Kubernetes manifests, operational shell scripts, and Gi
 
 ## Live Application & Verification Endpoints
 
-- **Frontend Application (CloudFront):** https://d3ks0x30pdrcr5.cloudfront.net
-- **Backend API Health Check:** https://d3ks0x30pdrcr5.cloudfront.net/api/v1/health
-- **Direct ALB Health Endpoint:** http://k8s-default-backenda-b08313ca8a-1218673443.us-east-1.elb.amazonaws.com/api/v1/health
+- **Frontend Application (CloudFront):** https://djxixmiu15i4u.cloudfront.net
+- **Backend API Health Check:** https://djxixmiu15i4u.cloudfront.net/api/v1/health
+- **Direct ALB Health Endpoint:** http://k8s-default-backenda-b08313ca8a-1909059499.us-east-1.elb.amazonaws.com/api/v1/health
 
  Architecture & Components
 
