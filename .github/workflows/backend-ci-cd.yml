@@ -48,7 +48,7 @@ jobs:
           docker build -t $ECR_REGISTRY/starttech-backend-api:$IMAGE_TAG ./backend
 
       - name: Scan Image with Trivy
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: ${{ steps.login-ecr.outputs.registry }}/starttech-backend-api:${{ github.sha }}
           format: "table"
